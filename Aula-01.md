@@ -40,3 +40,4 @@ clc
 //
 
 
+//Itens 8 frames -  calcular a distância do centro ao objeto, os ângulos - métodos mínimos quadrados - implementar as linhas de códigos da ultima folha;
